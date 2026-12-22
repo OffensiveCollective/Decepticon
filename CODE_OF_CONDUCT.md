@@ -36,8 +36,7 @@ or harmful.
 
 ## Scope
 
-This Code of Conduct applies within all community spaces, and also applies when
-an individual is officially representing the community in public spaces.
+This Code of Conduct applies within community spaces operated by Offensive Collective for its Decepticon fork, and when an individual is officially representing that community in public spaces. BitterSecurity's upstream community is governed by its own policy.
 
 Examples of community spaces include:
 - GitHub repositories, issues, pull requests, discussions, and wikis
@@ -53,8 +52,8 @@ Examples of representing the community:
 ## Enforcement
 
 Instances of abusive, harassing, or otherwise unacceptable behavior may be
-reported to the community leaders at **purpleailab@gmail.com**.
-All complaints will be reviewed and investigated promptly and fairly.
+reported privately to Offensive Collective at **offensivecollective@protonmail.com** with the subject `Conduct concern`. Include only a short description and a safe reference; request a suitable private channel before providing sensitive details. Do not post conduct reports publicly.
+Complaints will be reviewed fairly by authorized maintainers. For incidents in upstream community spaces, use the upstream project's own code of conduct.
 
 ## Enforcement Guidelines
 

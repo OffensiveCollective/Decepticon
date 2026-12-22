@@ -2,48 +2,26 @@
 
 ## Supported Versions
 
-Security updates are provided for the release line of the
-[latest final OSS release](https://github.com/BitterSecurity/Decepticon/releases/latest).
-Older release lines do not receive security fixes. Drafts, prereleases and
-`main` are not final releases; a fix on `main` does not update an installed
-version.
+This repository is Offensive Collective's fork of BitterSecurity/Decepticon. Check the [fork's releases](https://github.com/OffensiveCollective/Decepticon/releases) for published versions. A draft, prerelease, or change on `main` is not a final release. This policy does not promise support for an unpublished version.
+
+For releases of the original project, consult [BitterSecurity's upstream security policy](https://github.com/BitterSecurity/Decepticon/blob/main/SECURITY.md) and its release record.
 
 ## Reporting a Vulnerability
 
 **Do not open a public GitHub issue for security vulnerabilities.**
 
-If you discover a security vulnerability in Decepticon, please report it
-responsibly:
+For security concerns affecting the Offensive Collective fork:
 
-1. **GitHub Security Advisories** (preferred): Use [GitHub's private
-   vulnerability reporting](https://github.com/BitterSecurity/Decepticon/security/advisories/new)
-   (Security Advisories → "Report a vulnerability") to submit a report
-   directly. If this link returns a 404, the feature may be pending
-   enablement — use the email method below instead.
+1. **GitHub private vulnerability reporting:** Use the [fork's private reporting form](https://github.com/OffensiveCollective/Decepticon/security/advisories/new) when enabled.
+2. **Email fallback:** If the form is unavailable, contact **offensivecollective@protonmail.com** with the subject `Private security report request`, the affected version or commit, and a short non-sensitive description. Request a suitable private channel before sharing sensitive details or attachments.
 
-2. **Email** (fallback): Contact the maintainers at **markus@decepticon.red**
-   with:
-   - Description of the vulnerability
-   - Steps to reproduce
-   - Potential impact assessment
-   - Suggested fix (if any)
+Do not include live credentials, third-party personal information, private customer data, or sensitive report material in public channels. If the issue concerns the upstream project rather than our fork, follow [BitterSecurity's security reporting guidance](https://github.com/BitterSecurity/Decepticon/blob/main/SECURITY.md). Offensive Collective cannot receive or authorize reports on behalf of the upstream maintainers.
 
-## Response Timeline
+## Response and Coordinated Disclosure
 
-- **Acknowledgment**: Within 48 hours
-- **Triage / initial assessment**: Within 7 days
-- **Fix or mitigation**: Dependent on severity, typically within 30 days
+Maintainers will triage reports according to available capacity and work with reporters privately to agree on an appropriate disclosure timeline. No fixed response time, bounty, or release date is promised for the fork. Give maintainers a reasonable opportunity to investigate and remediate before disclosure.
 
-## Coordinated Disclosure
-
-We follow a coordinated disclosure process:
-
-- Reporters are asked to give maintainers a reasonable period to investigate
-  and ship a fix before any public disclosure.
-- Maintainers will work with the reporter to agree on a disclosure timeline
-  appropriate to the severity and complexity of the issue.
-- We are happy to credit reporters for responsibly disclosed vulnerabilities.
-  If you prefer to remain anonymous, let us know and we will respect that.
+Reporter credit is optional. Please specify an agreed public name or alias, or request anonymity. Do not disclose private information in acknowledgements.
 
 ## Scope
 
@@ -65,29 +43,11 @@ We follow a coordinated disclosure process:
   issue instead).
 - Vulnerabilities in third-party services not bundled with Decepticon.
 
-## Safe Harbor
+## Authorization and responsible research
 
-We support good-faith security research and will not pursue or support legal
-action against researchers who, in good faith, discover and report
-vulnerabilities in accordance with this policy. This safe harbor explicitly
-covers testing the **autonomous Decepticon agent itself** — probing its
-behavior and guardrails in good faith is authorized and will not be pursued
-legally, provided you stay within the rules below.
+This policy applies to the Offensive Collective fork and is not blanket authorization for testing any system, service, infrastructure, or target. Only perform research on systems you own or for which you have explicit permission. Follow the agreed scope and applicable rules; do not access or modify third-party data, disrupt services, or publish confidential information. Ask the relevant owner first if authorization is unclear.
 
-To qualify for safe harbor, you must:
-
-- Act in good faith and avoid privacy violations, data destruction, and any
-  interruption or degradation of services.
-- Not access, modify, or exfiltrate data that does not belong to you.
-- Not perform social engineering, phishing, or physical attacks against the
-  maintainers, contributors, or users.
-- Comply with all applicable laws.
-- Give maintainers reasonable time to remediate before public disclosure, as
-  described in the Coordinated Disclosure section above.
-
-Activity conducted consistently with this policy is considered authorized.
-If in doubt about whether a specific test is in scope, ask first via the
-reporting channels above.
+BitterSecurity's safe-harbor statements apply according to its own upstream policy and authority; they are not statements made on behalf of Offensive Collective. This fork's reporting policy does not create legal immunity or extend permission to third-party systems.
 
 ## Responsible Use
 

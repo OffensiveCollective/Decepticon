@@ -4,19 +4,13 @@ Thank you for your interest in contributing to Decepticon! Whether you're a secu
 
 ## First-Time Contributors
 
-We use a vouch system. This exists because AI makes it trivial to generate plausible-looking but low-quality contributions, and we can no longer trust by default.
+This repository is Offensive Collective's fork of [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon). The original project has its own contributor approval process. Approval from one project does not imply approval by the other.
 
-1. Open a [Vouch Request](https://github.com/BitterSecurity/Decepticon/discussions/new?category=vouch-request) discussion.
-2. Describe what you want to change and why.
-3. Write in your own words. AI-generated vouch requests will be denied.
-4. A maintainer will comment `/vouch` if approved, and the request discussion
-   will close automatically.
-5. **Get vouched before opening a PR.** Once vouched, you can submit pull requests.
+The inherited vouch system and its automated checks remain unchanged. Do not bypass these checks or assume that a maintainer has approved a contribution. While the fork's Discussions feature is unavailable, prospective first-time contributors should contact **offensivecollective@protonmail.com** with the subject `Decepticon contribution inquiry` and a brief, non-sensitive proposal written in their own words. Wait for a maintainer to clarify the applicable process before opening a pull request. Email contact alone is not vouch approval.
 
-A request is not approval. There is no guaranteed turnaround. Keep context
-and follow-up questions in the original discussion until a maintainer replies.
+If a vouch request category is available in this fork, follow its instructions and wait for an authorized maintainer to review the request. The upstream [Vouch Request process](https://github.com/BitterSecurity/Decepticon/discussions/new?category=vouch-request) is for contributions to BitterSecurity's project; do not use it to request approval for work on this fork.
 
-**If you are not vouched, any pull request you open will be automatically closed.** The PR and its discussion are preserved. Once vouched, open a new PR (preferred) or reopen the closed one. It cannot be held open or converted to a draft to bypass the check. Org members and collaborators with push access bypass this check. AI-assisted contributions are still welcome (see [Working with AI assistants](#working-with-ai-assistants)), but the vouch request itself must be written by you, the human.
+AI-assisted contributions remain subject to the [AI assistance rules](#working-with-ai-assistants). Vouch requests must be written by the human contributor, and there is no guaranteed turnaround.
 
 ## Getting Started
 
@@ -33,7 +27,7 @@ and follow-up questions in the original discussion until a maintainer replies.
 # The benchmark suite uses git submodules (xbow-validation-benchmarks,
 # MHBench). Clone with --recursive to fetch them; they are optional —
 # the main tool builds and runs without them.
-git clone --recursive https://github.com/BitterSecurity/Decepticon.git
+git clone --recursive https://github.com/OffensiveCollective/Decepticon.git
 cd Decepticon
 
 # Start with hot-reload (builds Docker images + watches for source changes)
@@ -57,7 +51,7 @@ make lint-fix      # Auto-fix lint issues
 ### Reporting Bugs
 
 Report vulnerabilities [privately](SECURITY.md). For ordinary defects, use
-the [public bug form](https://github.com/BitterSecurity/Decepticon/issues/new?template=bug_report.yml).
+the [fork's public bug form](https://github.com/OffensiveCollective/Decepticon/issues/new?template=bug_report.yml) when enabled. If Issues is unavailable, email **offensivecollective@protonmail.com** with a brief, non-sensitive support inquiry.
 Include the installed version, channel, platform and upgrade history. Use
 synthetic reproduction steps. If available, preview `doctor --share` locally
 and review each field before posting. Never attach raw logs or environment files.
@@ -83,7 +77,7 @@ Do not put private incident details into public labels or comments.
 
 ### Suggesting Features
 
-Use the [Feature Request](https://github.com/BitterSecurity/Decepticon/issues/new?template=feature_request.yml) issue template.
+Use the [fork's Feature Request](https://github.com/OffensiveCollective/Decepticon/issues/new?template=feature_request.yml) issue template when Issues is enabled. Otherwise, send a concise, non-sensitive proposal to the official email address. Use the original project's contribution process for upstream requests.
 
 ### Submitting Pull Requests
 
